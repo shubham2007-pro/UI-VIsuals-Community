@@ -54,5 +54,6 @@ app.get("/*", function (req, res) {
 });
 
 app.listen(process.env.PORT || 5000, () => {
-    console.log("Server started");
+    console.log("ON PORT 5000")
+    console.log("Server started");  
 })
