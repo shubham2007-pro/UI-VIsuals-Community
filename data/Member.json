@@ -1,86 +1,94 @@
 [
-    {
-        "name":"Aashan Bajgain",
-        "img":"/image/team/Aashan_Bajgain.png"
-    },
-    {
-        "name": "Akriti Kumari Dev",
-        "img": "/image/team/Akriti_Kumari_Dev.png"
-    },
-    {
-        "name": "Ankita Chaulagain",
-        "img": "/image/team/Ankita_Chaulagain.png"
-    },
-    {
-        "name": "Banid Prajapati",
-        "img": "/image/team/Banid_Prajapati.png"
-    },
-    {
-        "name": "Binay Maharjan",
-        "img": "/image/team/Binay_Maharjan.png"
-    },
-    {
-        "name": "Bristina Prajapati",
-        "img": "/image/team/Bristina_Prajapati.png"
-    },
-    {
-        "name": "Deleena Rana",
-        "img": "/image/team/Deleena_Rana.png"
-    },
-    {
-        "name": "Dependra Thapa",
-        "img": "/image/team/Dependra_Thapa.png"
-    },
-    {
-        "name":"Diya Shrestha",
-        "img":"/image/team/Diya_Shrestha.png"
-    },
-    {
-        "name":"Kenab Kushal KC",
-        "img":"/image/team/Kenab_Kushal_KC.png"
-    },
-    {
-        "name":"Pragati Kuinkel",
-        "img":"/image/team/Pragati_Kuinkel.png"
-    },
-    {
-        "name":"Prajwol Neupane",
-        "img":"/image/team/Prajwol_Neupane.png"
-    },
-    {
-        "name": "Preukti Parajuli",
-        "img": "/image/team/Preukti_Parajuli.png"
-    },
-
-    {
-        "name": "Pukar Karki",
-        "img": "/image/team/Pukar_Karki.png"
-    },
-    {
-        "name": "Riket Pokharel",
-        "img": "/image/team/Riket_Pokharel.png"
-    },
-    {
-        "name":"Saina Shrestha",
-        "img":"/image/team/Saina_Shrestha.png"
-    },
-    {
-        "name":"Sambriddhi Shrestha",
-        "img":"/image/team/Sambriddhi_Shrestha.png"
-    },
-    {
-        "name":"Sarthak Pandit",
-        "img":"/image/team/Sarthak_Pandit.png"
-    },
-    {
-        "name": "Shristina Prajapati",
-        "img": "/image/team/Shristina_Prajapati.png"
-    },
-    {
-        "name":"Sneha Raut",
-        "img":"/image/team/Sneha_Raut.png"
-    },{
-        "name":"Tarang Regmi",
-        "img":"/image/team/Tarang_regmi.png"
-    }
+  {
+    "name": "Aryamaditya Mathema",
+    "img": "/image/team/Aryamaditya_Mathema.png"
+  },
+  {
+    "name": "Kritish Dhakal",
+    "img": "/image/team/Kritish_Dhakal.png"
+  },
+  {
+    "name": "Sanyam Rajbhandari",
+    "img": "/image/team/Sanyam_Rajbhandari.png"
+  },
+  {
+    "name": "Kamana Ramtel",
+    "img": "/image/team/Kamana_Ramtel.png"
+  },
+  {
+    "name": "Shashank Pandey",
+    "img": "/image/team/Shashank_Pandey.png"
+  },
+  {
+    "name": "Saiman Hamal",
+    "img": "/image/team/Saiman_Hamal.png"
+  },
+  {
+    "name": "Barsha Shrestha",
+    "img": "/image/team/Barsha_Shrestha.png"
+  },
+  {
+    "name": "Muskan Shrestha",
+    "img": "/image/team/Muskan_Shrestha.png"
+  },
+  {
+    "name": "Alina Shrestha",
+    "img": "/image/team/Alina_Shrestha.png"
+  },
+  {
+    "name": "Bibika Shrestha",
+    "img": "/image/team/Bibika_Shrestha.png"
+  },
+  {
+    "name": "Kanin Maharjan",
+    "img": "/image/team/Kanin_Maharjan.png"
+  },
+  {
+    "name": "Sambhu Kamti",
+    "img": "/image/team/Sambhu_Kamti.png"
+  },
+  {
+    "name": "Suyog Bastakoti",
+    "img": "/image/team/Suyog_Bastakoti.png"
+  },
+  {
+    "name": "Bibhuti Shrestha",
+    "img": "/image/team/Bibhuti_Shrestha.png"
+  },
+  {
+    "name": "Samartha Shakya",
+    "img": "/image/team/Samartha_Shakya.png"
+  },
+  {
+    "name": "Srijay Mehar Shrestha",
+    "img": "/image/team/Srijay_Mehar_Shrestha.png"
+  },
+  {
+    "name": "Salina Jyakhwa",
+    "img": "/image/team/Salina_Jyakhwa.png"
+  },
+  {
+    "name": "Lasta Dhakhwa",
+    "img": "/image/team/Lasta_Dhakhwa.png"
+  },
+  {
+    "name": "Sanjiwani Karki",
+    "img": "/image/team/Sanjiwani_Karki.png"
+  },
+  {
+    "name": "Aman Kumar Mahatto",
+    "img": "/image/team/Aman_Kumar_Mahatto.png"
+  },
+  {
+    "name": "Kamal Dhital",
+    "img": "/image/team/Kamal_Dhital.png"
+  },
+  {
+    "name": "Krishtina Oli",
+    "img": "/image/team/Krishtina_Oli.png"
+  },
+  {
+    "name": "Luniva Shrestha",
+    "img": "/image/team/Luniva_Shrestha.png"
+  }
 ]

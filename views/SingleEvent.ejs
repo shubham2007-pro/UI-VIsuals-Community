@@ -12,6 +12,8 @@
     <title>UI Visuals | <%= data.name %></title>
   </head>
   <body>
+
+    
     <div
       class="flex flex-col justify-end bg w[100%] h-[70vh] pb-[30px] bg-gradient-to-b from-primary-main via-transparent to-primary-mid"
       id="bg"
@@ -57,7 +59,7 @@
       </div>
       <div class="px-[10%] z-[2] flex flex-col items-center">
         <h2 class="font-sb sm:text-xxxl text-xxl text-text-main leading-[120%] text-center">
-          <%= data.name %>
+          <%= data.name %> 
         </h2>
         <span>
           <div class="text-text-main flex flex-row items-center gap-[5px]">
@@ -92,16 +94,18 @@
         <% } %>
       </div>
     </div>
+
+
     <div
       class="px-[10%] py-[30px] flex flex-col items-center gap-[20px] bg-gradient-to-b from-primary-main to-primary-mid"
     >
       <% for (var i = 0; i < data.description.length; i++) { %> <%
       if(data.description[i].paragraph){ %>
       <p class="font-rg sm:text-xs text-xxs text-text-main leading-[180%]">
-        <%= data.description[i].paragraph %>
+        <%= data.description[i].paragraph %> 
       </p>
       <% } else if(data.description[i].image){%>
-      <img src="<%= data.description[i].image %>" class="sm:w-[80%] w-[100%]"/>
+      <img src="<%= data.description[i].image %>" class="sm:max-w-[80%] max-w-[100%]"/>
       <% } else if(data.description[i].title){%>
            <div class="w-[100%] flex flex-row items-center justify-center gap-[40px]">
             <img src="<%= data.description[i].poster %>" class="sm:w-[20%] w-[40%] aspect-square object-cover"/>

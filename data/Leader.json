@@ -1,37 +1,65 @@
 [
-    {
-        "name":"Sugam Paudyal",
-        "img":"/image/team/Sugam_Paudyal.png",
-        "linkedInLink":"https://www.linkedin.com/in/sugampaudyal/",
-        "mailLink":"mailto:np03cs4s220241@heraldcollege.edu.np",
-        "instagramLink":"https://www.instagram.com/shugam_paudyal/?hl=en"
-    },
-    {
-        "name":"Prajeet Shrestha",
-        "img":"/image/team/Prajeet_Shrestha.png",
-        "linkedInLink":"https://www.linkedin.com/in/prajeet-shrestha-b13b95215/",
-        "mailLink":"mailto:np03cs4m210019@heraldcollege.edu.np",
-        "instagramLink":"https://www.instagram.com/prajeet_d_shrestha/?hl=en"
-    },
-    {
-        "name":"Pramisha Shrestha",
-        "img":"/image/team/Pramisha_Shrestha.png",
-        "linkedInLink":"https://www.linkedin.com/in/pramisha-shrestha-287355241/",
-        "mailLink":"mailto:np03cs4a210027@heraldcollege.edu.np",
-        "instagramLink":"https://www.instagram.com/_pramisha_shrestha_/?hl=en"
-    },
-    {
-        "name":"Junu Shrestha",
-        "img":"/image/team/Junu_Shrestha.png",
-        "linkedInLink":"https://www.linkedin.com/in/junu-shrestha-909a06224/",
-        "mailLink":"mailto:np03cs4a210023@heraldcollege.edu.np",
-        "instagramLink":"https://www.instagram.com/junustha7/?hl=en"
-    },
-    {
-        "name":"Grishna Vaidya",
-        "img":"/image/team/Grishna_Vaidya.png",
-        "linkedInLink":"https://www.linkedin.com/in/grishna-vaidya-289144238/",
-        "mailLink":"mailto:np03cs4s220237@heraldcollege.edu.np",
-        "instagramLink":"https://www.instagram.com/grishnavaidya/?hl=en"
-    }
+  {
+    "name": "Kenab Kushal K.C.",
+    "img": "/image/team/Kenab_Kushal_KC.png",
+    "linkedInLink": "https://www.linkedin.com/in/kenabkc/",
+    "mailLink": "mailto:np03cs4a220404@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/_kenabey_/"
+  },
+  {
+    "name": "Tarang Regmi",
+    "img": "/image/team/Tarang_Regmi.png",
+    "linkedInLink": "https://www.linkedin.com/in/tarang-regmi-276285313/",
+    "mailLink": "mailto:np03cs4a220438@heraldcollege.edu.np",
+    "instagramLink": "https://www.linkedin.com/in/tarang-regmi-276285313/"
+  },
+  {
+    "name": "Sambriddhi Shrestha",
+    "img": "/image/team/Sambriddhi_Shrestha.png",
+    "linkedInLink": "https://www.linkedin.com/in/sambriddhishrestha/",
+    "mailLink": "mailto:np03cs4a220286@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/abddhiimrs/"
+  },
+  {
+    "name": "Banid Prajapati",
+    "img": "/image/team/Banid_Prajapati.png",
+    "linkedInLink": "https://www.linkedin.com/in/banidprajapati/",
+    "mailLink": "mailto:np03cs4a220015@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/banid.8/"
+  },
+  {
+    "name": "Binay Maharjan",
+    "img": "/image/team/Binay_Maharjan.png",
+    "linkedInLink": "https://www.linkedin.com/in/binaymaharjan/",
+    "mailLink": "mailto:np03cs4a220143@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/binayizcold/"
+  },
+  {
+    "name": "Deleena Rana",
+    "img": "/image/team/Deleena_Rana.png",
+    "linkedInLink": "https://www.linkedin.com/in/deleenananaa/",
+    "mailLink": "mailto:np03cs4a220391@heraldcollege.edu.np ",
+    "instagramLink": "https://www.instagram.com/dele.ena/"
+  },
+  {
+    "name": "Shristina Prajapati",
+    "img": "/image/team/Shristina_Prajapati.png",
+    "linkedInLink": "https://www.linkedin.com/in/shristina-prajapati-b9615625a/",
+    "mailLink": "mailto:np03cs4a220269@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/shristii__prajapati/"
+  },
+  {
+    "name": "Bristina Prajapati",
+    "img": "/image/team/Bristina_Prajapati.png",
+    "linkedInLink": "https://www.linkedin.com/in/bristina-prajapati-63649325a/",
+    "mailLink": "mailto:np03cs4a220270@heraldcollege.edu.np",
+    "instagramLink": "https://www.instagram.com/shristii__prajapati/"
+  },
+  {
+    "name": "Diya Shrestha",
+    "img": "/image/team/Diya_Shrestha.png",
+    "linkedInLink": "https://www.linkedin.com/in/diya-shrestha-16a76625a/",
+    "mailLink": "mailto:np03cs4a220392@heraldcollege.edu.np ",
+    "instagramLink": "https://www.instagram.com/diya._.shrestha/"
+  }
 ]
