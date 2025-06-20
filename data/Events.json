@@ -3,12 +3,12 @@
     "id": "poster-revival",
     "name": "Poster Revival",
     "location": "Herald College Kathmandu, Naxal",
-    "date": "April 22th & 23rd, 2024",
+    "date": "April 25th & 27th, 2024",
     "headerImage": [
       "/image/events/Poster_Revival/group-pr.jpg",
       "/image/events/Poster_Revival/sub-group-pr.jpg"
     ],
-    "profileImage": "/image/events/Poster_Revival/PosterRevive.jpg",
+    "profileImage": "/image/events/Poster_Revival/PosterRevivalDigialStandee.jpg",
     "description": [
       {
         "paragraph": "UI Visuals recently organized a two-day creative competition titled PosterRevival: Vintage to Visionary, designed to inspire students to reimagine iconic Hollywood movie posters from the 2000s through their own artistic lens. The event served as a platform for students to break traditional design norms and explore bold, abstract, and personal interpretations of cinematic visuals."
@@ -73,7 +73,7 @@
         "poster": "/image/events/DesignXplore_2024/360mm-stories.jpg"
       },
       {
-        "paragraph": "The 360MM Stories challenge took students on a journey of discovery and visual storytelling. Participating teams from different colleges were assigned the same location with the task of uncovering hidden spots and showcasing them through a series of 5–7 photos and a 2–3minute video. The aim was to explore unseen perspectives and share their narrative in a compelling visual format. This challenge encouraged collaboration, urban exploration, and a deep dive into the art of photography and videography."
+        "paragraph": "The 360MM Stories challenge took students on a journey of discovery and visual storytelling. Participating teams from different colleges were assigned the same location with the task of uncovering hidden spots and showcasing them through a series of 5–7 photos and a 2–3 minute video. The aim was to explore unseen perspectives and share their narrative in a compelling visual format. This challenge encouraged collaboration, urban exploration, and a deep dive into the art of photography and videography."
       },
       {
         "image": "/image/events/DesignXplore_2024/360-gallery.png"
@@ -104,7 +104,7 @@
       },
       {
         "title": "कलाक्रम (Finale Event)",
-        "date": "August 30th,2024 at 02:00 PM",
+        "date": "August 30th, 2024 at 02:00 PM",
         "location": "Herald College Kathmandu, Naxal",
         "poster": "/image/events/DesignXplore_2024/kalakram.jpg"
       },
