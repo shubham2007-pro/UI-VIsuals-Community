@@ -1,5 +1,189 @@
 [
   {
+    "id": "visual-gaatha-2025",
+    "name": "Visual गाथा",
+    "location": "Herald College Kathmandu, Naxal",
+    "date": "From June 8th to August 25th, 2025",
+    "headerImage": [
+      "/image/events/Visual_Gaatha/VisualGaatha-2.jpg",
+      "/image/events/Visual_Gaatha/VisualGaatha-3.jpg",
+      "/image/events/Visual_Gaatha/VisualGaatha-4.jpg",
+      "/image/events/Visual_Gaatha/VisualGaatha-5.jpg",
+      "/image/events/Visual_Gaatha/VisualGaatha-6.jpeg"
+    ],
+    "profileImage": "/image/events/Visual_Gaatha/VisualGaatha.jpg",
+    "description": [
+      {
+        "paragraph": "As a flagship initiative of Herald DevFest 2025, UI Visuals introduced Visual गाथा - an immersive creative journey rooted in the art of storytelling. Inspired by the Nepali word \"गाथा\", meaning a tale or narrative, the initiative was designed to explore how stories can be expressed through diverse visual and creative mediums. Under Visual गाथा, a total of eight distinct events were hosted, each uniquely crafted to align with the central theme of storytelling while highlighting different forms of visual expression, design thinking, and creative exploration."
+      },
+      {
+        "paragraph": "Spanning the course of DevFest, Visual गाथा brought together students, creatives, and industry professionals, culminating in a dedicated closing event that tied together the narratives formed throughout the initiative. The journey was enriched by the presence of multiple guest speakers and collaborators who shared their experiences and insights, as well as sponsors whose support played a crucial role in bringing the initiative to life. Together, these contributions helped Visual गाथा become a platform that celebrated stories—told through visuals, ideas, and shared creative experiences."
+      },
+      {
+        "title": "Adobe Academy: From Tools to Tales",
+        "date": "June 12th & 13th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Adobe_Academy.png"
+      },
+      {
+        "paragraph": "Adobe Academy was a two-day hands-on learning experience conducted under the Visual गाथा initiative as part of Herald DevFest 2025. The first day featured a comprehensive workshop on Adobe Photoshop, where participants were introduced to essential tools, techniques, and workflows for image manipulation and visual composition. The session was led by Mr. Pratik Bajracharya, who guided students through practical demonstrations and real-world use cases, helping them build a strong foundation in digital visual design."
+      },
+      {
+        "paragraph": "The second day continued with an in-depth workshop on Adobe Illustrator, focusing on vector design, illustration techniques, and creative asset creation. Participants were assigned practical tasks at the end of each workshop, requiring them to create and submit original visuals using the skills they had learned. Those who successfully completed and submitted both tasks within the given timeframe were awarded a Herald College Kathmandu–certified certificate of completion, recognizing their active participation and newly acquired design skills."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/AdobeAcademy_Collage.png"
+      },
+      {
+        "title": "BrandStorm: Where Identity Meets Imagination",
+        "date": "June 26th & 27th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Brand_Storm.png"
+      },
+      {
+        "paragraph": "Brandstorm was a two-day immersive branding experience conducted under the Visual गाथा initiative during Herald DevFest 2025. The first day featured a detailed branding workshop led by Mr. Juned Ahamad Miya, popularly known as Juned Reviews on Instagram. The session focused on the fundamentals of branding, visual identity, storytelling through design, and how everyday products can be transformed into meaningful brands through strong narratives and strategic thinking."
+      },
+      {
+        "paragraph": "On the second day, participants who attended the workshop were divided into groups of up to five members and challenged to apply their learnings in a hands-on branding exercise. Each group was given a simple empty water bottle as a starting point and tasked with creating an entirely new brand around it. The water bottle served as a flexible theme, allowing teams to explore creative freedom in defining the product’s purpose, identity, and story. This practical challenge encouraged collaboration, innovation, and the translation of theory into real-world branding concepts."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/BrandStorm/Pawitra.png"
+      },
+      {
+        "paragraph": "The second-day branding challenge concluded with Team Theta emerging as the winner for their brand *Pawitra: Stay Cool, Stay Pawitra*. Drawing inspiration from the traditional Nepali *Karuwa* and blending it with modern design sensibilities, Pawitra focused on mindful, eco-friendly hydration. The brand emphasized purity, balance, and sustainability through health-conscious features and customizable local art, positioning hydration as a meaningful and aesthetic ritual for eco-conscious Nepali consumers."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/BrandStorm/Re-Taw.png"
+      },
+      {
+        "paragraph": "The runner-up position was secured by Team 4th Row 3rd Column with their brand *Re-Taw: Built to Preserve*. Rooted in the concept of the 3Rs, Re-Taw combined Italian elegance with Newar cultural identity, with the name symbolizing ownership and trust. Their BPA-free, anti-slip bottle design highlighted durability, sustainability, and inclusivity, aiming to preserve taste and nutrients while promoting responsible consumption through strong storytelling and creative marketing."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/BrandStorm_Collage.png"
+      },
+      {
+        "title": "ChakraChitra : Stories Within Every Spiral",
+        "date": "July 8th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Chakra_Chitra.png"
+      },
+      {
+        "paragraph": "ChakraChitra was a focused creative and wellness session conducted under the Visual गाथा initiative as part of Herald DevFest 2025. The event introduced participants to the principles of color theory and color therapy, exploring how colors influence emotions, balance, and expression. Concluding with a guided mandala-making activity, participants applied their learnings by coloring mandalas according to their personal interpretations, resulting in unique, meaningful artworks that reflected individual creativity and inner narratives."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/ChakraChitra_Collage.png"
+      },
+      {
+        "title": "Through Your Lens: Your Day, Your Story",
+        "date": "July 20th & July 21st, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Through Your Lens.png"
+      },
+      {
+        "paragraph": "Through Your Lens was a two-day visual storytelling challenge conducted under the Visual गाथा initiative during Herald DevFest 2025. Participants competed in teams of two to three members and were tasked with capturing compelling narratives through video. On the first day, teams were taken to the Pashupatinath area, where they explored the surroundings and documented moments, culture, and atmosphere through their lenses, focusing on observational storytelling and visual depth."
+      },
+      {
+        "paragraph": "The second day shifted the focus to post-production, as participants gathered at the event venue to edit the footage they had captured the previous day. Using editing techniques and narrative structuring, teams crafted short videos that transformed raw visuals into cohesive stories. This phase emphasized storytelling flow, pacing, and emotional impact, allowing participants to refine their creative vision and present a complete visual narrative."
+      },
+      {
+        "paragraph": "At the conclusion of the challenge, the winning team was awarded a cash prize of NPR 5,000 in recognition of their outstanding storytelling, technical execution, and creative vision. Their video stood out for its strong narrative arc and effective use of visuals to convey meaning and emotion within a limited timeframe."
+      },
+      {
+        "paragraph": "The runner-up team received a cash prize of NPR 2,500 for their impressive interpretation of the theme and well-executed visual narrative. Their work demonstrated thoughtful storytelling, collaborative effort, and a strong understanding of how everyday moments can be transformed into engaging cinematic stories."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/ThroughYourLens_Collage.png"
+      },
+      {
+        "title": "Matkala: Crafting Timeless Stories",
+        "date": "July 24th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Matkala.png"
+      },
+      {
+        "paragraph": "Matkala was a one-day immersive pottery exhibition held under the Visual गाथा initiative as part of Herald DevFest 2025. Designed as a hands-on creative experience, the event invited visitors to engage directly with the art of pottery, allowing them to shape, mold, and create their own pieces throughout the day. Guided by artists Ms. Kashish Maharjan and Ms. Samjhana Rai, participants explored the storytelling potential of clay—expressing ideas, emotions, and cultural narratives through tactile craftsmanship and mindful creation."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/Matkala_Collage.png"
+      },
+      {
+        "title": "Visual Baithak: Decoding Visual Culture",
+        "date": "July 31st, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Visual Baithak.png"
+      },
+      {
+        "paragraph": "Visual Baithak was an insightful panel discussion held under the Visual गाथा initiative as part of Herald DevFest 2025, centered on the theme “Exploring the Intersection of AI and Visual Design: How Various Subdomains of AI Are Influencing User Experience and Creativity.” The session delved into how AI-driven tools are shaping visual storytelling, creative workflows, and user-centric design, highlighting the opportunities and challenges of integrating technology with artistic expression."
+      },
+      {
+        "paragraph": "The discussion featured a distinguished panel of industry experts, including Ms. Anna Dhakal, a painter and digital creator inspiring over 140,000 followers on TikTok and Instagram; Mr. Lokendra Parajuli, a veteran filmmaker and versatile digital cinema expert with decades of experience as a DI Colorist, animator, director, and instructor; Mr. Suraj Paudel, Production Head at InDepth Story, a popular Nepali YouTube channel with over 670,000 subscribers; and Mr. Sunny K. Tuladhar, Senior AI Engineer at Leapfrog with expertise in recommendation systems, generative AI, and a background in mechanical engineering, who is also a part-time musician. Their combined insights provided a rich exploration of how AI intersects with visual creativity across multiple domains."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/VisualBaithak_Collage.png"
+      },
+      {
+        "title": "Artlings: Painting Each Others Stories",
+        "date": "July 31st, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Artlings.png"
+      },
+      {
+        "paragraph": "Artlings was a heartwarming community engagement event held under the Visual गाथा initiative at Saligram Bal Griha, Lubhu, as part of Herald DevFest 2025. The event aimed to combine creativity, play, and social contribution by bringing together students and artists to interact with the children at the orphanage. Participants engaged the kids in a variety of activities, including origami sessions and fun games, fostering joy, learning, and teamwork."
+      },
+      {
+        "paragraph": "The highlight of the day was a painting session led by Ms. Sudikshya Dongol, better known as SudusCreation, artist and founder of Kalashala Nepal, where the children expressed themselves through colors and creativity. In addition to the creative sessions, the community contributed useful gifts such as footballs, basketballs, badminton sets, and books, enhancing the children’s recreational and educational resources. Artlings successfully combined artistic exploration with meaningful social impact, leaving a lasting impression on both participants and the children."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/Artlings_Collage.png"
+      },
+      {
+        "title": "Game in Frame: Where Games Take Shape",
+        "date": "August 19th & August 20th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Game_in_Frame.png"
+      },
+      {
+        "paragraph": "Game in Frame was an action-packed two-day event held under the Visual गाथा initiative in collaboration with Herald DevCorps' GameDev Heroes, showcasing the intersection of game design, UI/UX, and competitive gaming during Herald DevFest 2025. The event was structured around three engaging sub-events that offered participants a mix of learning, creativity, and hands-on experience, appealing to both aspiring game designers and gaming enthusiasts."
+      },
+      {
+        "paragraph": "The first day featured TalkGUI, an insightful session on the importance of UI/UX in games, hosted by Mr. Himal Timilsina, providing participants with practical knowledge on designing engaging game interfaces. Day one also marked the kickoff of KickOff, a two-day solo FIFA tournament on PS5 consoles provided by sponsors Kunyo Gears, where players competed in the round of 64, blending competitive spirit with individual skill and strategy."
+      },
+      {
+        "paragraph": "The second day continued KickOff from the round of 32 up to the finals, generating excitement and showcasing the individual talent of participants. Additionally, the day hosted GameVision, a Final Year Project showcase where seniors Samyog Karki, Aaryan Shrestha, and Swornim KC presented their game-related projects, inspiring attendees with innovative ideas, design techniques, and practical applications in game development."
+      },
+      {
+        "paragraph": "KickOff concluded with the winner receiving a custom jersey from our sponsor GSports along with a cash prize of NPR 5,000, recognizing their exceptional skill, strategy, and performance throughout the competition. Their gameplay demonstrated precision, adaptability, and mastery under high-pressure matches."
+      },
+      {
+        "paragraph": "The runner-up was awarded a cash prize of NPR 2,500 for their remarkable performance and determination. Their journey through KickOff highlighted focus, resilience, and competitive spirit, making the event thrilling and memorable for both participants and spectators."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/GameInFrame_Collage.png"
+      },
+      {
+        "title": "Canvas of Honour",
+        "date": "August 29th, 2025",
+        "location": "Herald College Kathmandu, Naxal",
+        "poster": "/image/events/Visual_Gaatha/Canvas_of_Honour.png"
+      },
+      {
+        "paragraph": "Canvas of Honour marked the concluding chapter of Visual गाथा, bringing together the stories, connections, and creative journeys shaped throughout the initiative under UI Visuals DevFest 2025. Designed as a final celebration, the event welcomed participants from all previous Visual गाथा programs for an evening of recognition, reflection, and collective closure."
+      },
+      {
+        "paragraph": "The event served as the official platform for the first-time announcement and awarding of winners from key Visual गाथा events, including BrandStorm, Through Your Lens, and Game in Frame: KickOff. Outstanding teams and individuals were honored in the presence of peers, judges, and the creative community, celebrating excellence across branding, visual storytelling, and visual design for interactive media."
+      },
+      {
+        "paragraph": "Aligned with the core theme of Visual गाथा, the event featured reflections from Mr. Dinesh DC, Executive Chairperson of the Film Development Board of Nepal, who shared personal experiences from his journey in visuals, filmmaking, and storytelling. His insights reinforced the role of visual narratives in shaping culture, emotion, and meaning across creative mediums."
+      },
+      {
+        "paragraph": "The presence of judges from earlier Visual गाथा events added a sense of continuity and shared purpose, bringing the journey full circle. Canvas of Honour concluded with a light snack and networking session, offering participants, judges, guests, and organizers a relaxed space to connect, exchange stories, and celebrate the collective creative journey of Visual गाथा."
+      },
+      {
+        "image": "/image/events/Visual_Gaatha/CanvasOfHonour_Collage.png"
+      }
+    ]
+  },
+  {
     "id": "poster-revival",
     "name": "Poster Revival",
     "location": "Herald College Kathmandu, Naxal",
